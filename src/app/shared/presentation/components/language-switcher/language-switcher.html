@@ -1,0 +1,15 @@
+<mat-button-toggle-group
+  [value]="currentLang"
+  aria-label="Language selector"
+  name="language"
+>
+  @for (language of languages; track language) {
+    <mat-button-toggle
+      (click)="useLanguage(language)"
+      [aria-label]="'language.switchTo' | translate: { lang: language.toUpperCase() }"
+      [value]="language"
+    >
+      {{ language.toUpperCase() }}
+    </mat-button-toggle>
+  }
+</mat-button-toggle-group>

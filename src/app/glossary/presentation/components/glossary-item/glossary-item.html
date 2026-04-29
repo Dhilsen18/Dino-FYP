@@ -1,0 +1,64 @@
+<mat-card class="glossary-card" [attr.aria-label]="ariaLabel">
+  <mat-card-header>
+    <mat-card-title>{{ term.term }}</mat-card-title>
+    <mat-card-subtitle>{{ term.definition }}</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content class="glossary-content">
+    <p class="glossary-row">
+      <span class="label">{{ 'glossary.labels.category' | translate }}:</span>
+      <span class="value">{{ term.categoryName }}</span>
+    </p>
+
+    <p class="glossary-row">
+      <span class="label">{{ 'glossary.labels.published' | translate }}:</span>
+      <span class="value">{{
+        term.isPublished ? ('glossary.values.yes' | translate) : ('glossary.values.no' | translate)
+      }}</span>
+    </p>
+
+    <p class="glossary-row">
+      <span class="label">{{ 'glossary.labels.relatedDinosaurs' | translate }}:</span>
+      <span class="value">{{ term.relatedDinosaurs.length }}</span>
+    </p>
+
+    <p class="glossary-row">
+      <span class="label">{{ 'glossary.labels.createdAt' | translate }}:</span>
+      <span class="value">{{ term.createdAt | date: 'mediumDate' }}</span>
+    </p>
+
+    <p class="glossary-row">
+      <span class="label">{{ 'glossary.labels.updatedAt' | translate }}:</span>
+      <span class="value">{{ term.updatedAt | date: 'mediumDate' }}</span>
+    </p>
+
+    <p class="glossary-row meta">
+      <span class="label">{{ 'glossary.labels.metaDescription' | translate }}:</span>
+      <span class="value">{{ term.metaDescription }}</span>
+    </p>
+  </mat-card-content>
+
+  <mat-card-actions class="glossary-actions">
+    <button
+      mat-button
+      type="button"
+      (click)="openExploreMore()"
+      [attr.aria-label]="'glossary.actions.exploreMore' | translate"
+    >
+      {{ 'glossary.actions.exploreMore' | translate }}
+    </button>
+
+    <span class="actions-spacer"></span>
+
+    <button
+      mat-button
+      type="button"
+      (click)="shareTerm()"
+      [attr.aria-label]="'glossary.actions.shareTerm' | translate"
+    >
+      <mat-icon aria-hidden="true">share</mat-icon>
+      {{ 'glossary.actions.shareTerm' | translate }}
+    </button>
+  </mat-card-actions>
+</mat-card>
+

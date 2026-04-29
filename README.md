@@ -1,6 +1,23 @@
-# Pc120262u202319440
+# DinoFYI Glossary (pc120262u202319440)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
+Angular + TypeScript web application that consumes the DinoFYI Glossary API and renders glossary terms as Material Design cards with EN/ES i18n.
+
+## Features
+
+- **Toolbar**: DinoFYI logo + title, language toggle (EN | ES)
+- **Glossary view**: cards (2 per row on desktop) showing term, definition and extra fields from the API
+- **Card actions**:
+  - **Explore More**: opens the term page on DinoFYI in a new tab
+  - **Share Glossary Term**: uses Web Share API or clipboard fallback
+- **Footer**: copyright line + developer attribution
+- **Architecture**: domain-driven, layered & component-based (domain/application/infrastructure/presentation)
+- **State management**: Angular Signals
+- **i18n**: `@ngx-translate/core` + `@ngx-translate/http-loader` (English by default)
+
+## API
+
+- Endpoint: `https://dinofyi.com/api/v1/glossary/`
+- Website term URL: `https://dinofyi.com/glossary/<glossary-term>/`
 
 ## Development server
 
@@ -11,6 +28,15 @@ ng serve
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+
+## Author
+
+- **Code**: U202319440
+- **Name**: Dhilsen Mallqui Vilca
+
+## Notes
+
+This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
 
 ## Code scaffolding
 

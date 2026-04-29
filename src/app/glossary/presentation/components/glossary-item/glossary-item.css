@@ -1,0 +1,38 @@
+.glossary-card {
+  height: 100%;
+}
+
+.glossary-content {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.glossary-row {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 10rem 1fr;
+  gap: 0.5rem;
+}
+
+.glossary-row.meta {
+  grid-template-columns: 10rem 1fr;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.value {
+  color: rgba(0, 0, 0, 0.75);
+  word-break: break-word;
+}
+
+.glossary-actions {
+  display: flex;
+  align-items: center;
+}
+
+.actions-spacer {
+  flex: 1 1 auto;
+}
+

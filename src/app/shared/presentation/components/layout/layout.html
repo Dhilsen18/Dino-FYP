@@ -1,0 +1,21 @@
+<mat-toolbar color="primary" class="toolbar">
+  <div class="toolbar-left">
+    <img
+      [src]="logoUrl"
+      alt="DinoFYI"
+      class="brand-logo"
+    />
+    <span class="title">{{ 'app.title' | translate }}</span>
+  </div>
+
+  <span class="spacer"></span>
+
+  <app-language-switcher />
+</mat-toolbar>
+
+<main class="content" role="main" aria-label="Glossary content">
+  <h1>{{ 'glossary.title' | translate }}</h1>
+  <app-glossary-list [terms]="terms()" [error]="error()" [loading]="loading()"></app-glossary-list>
+</main>
+
+<app-footer />

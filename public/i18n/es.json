@@ -1,0 +1,36 @@
+{
+  "app": {
+    "title": "DinoFYI"
+  },
+  "glossary": {
+    "title": "Glosario",
+    "error": "No se pudieron cargar los términos del glosario. Intenta de nuevo.",
+    "labels": {
+      "category": "Categoría",
+      "published": "Publicado",
+      "relatedDinosaurs": "Dinosaurios relacionados",
+      "createdAt": "Creado el",
+      "updatedAt": "Actualizado el",
+      "metaDescription": "Meta descripción"
+    },
+    "actions": {
+      "exploreMore": "Explorar más",
+      "shareTerm": "Compartir término del glosario"
+    },
+    "values": {
+      "yes": "Sí",
+      "no": "No"
+    },
+    "a11y": {
+      "gridLabel": "Cuadrícula de términos del glosario",
+      "loadingLabel": "Cargando términos del glosario"
+    }
+  },
+  "language": {
+    "switchTo": "Cambiar idioma a {{lang}}"
+  },
+  "footer": {
+    "copyright": "Copyright © 2026 DinoFYI. All rights reserved.",
+    "developedBy": "Desarrollado por"
+  }
+}

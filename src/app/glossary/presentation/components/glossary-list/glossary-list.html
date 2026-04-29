@@ -1,0 +1,14 @@
+@if (loading) {
+  <div class="feedback-state">
+    <mat-spinner [attr.aria-label]="'glossary.a11y.loadingLabel' | translate"></mat-spinner>
+  </div>
+} @else if (error) {
+  <p class="feedback-state error" role="status" aria-live="polite">{{ error | translate }}</p>
+} @else {
+  <section class="grid" [attr.aria-label]="'glossary.a11y.gridLabel' | translate">
+    @for (term of terms; track term.slug) {
+      <app-glossary-item [term]="term" />
+    }
+  </section>
+}
+
